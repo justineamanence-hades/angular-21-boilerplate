@@ -1,4 +1,4 @@
 export const environment = {
     production: true,
-    apiUrl: 'https://angular-21-boilerplate-backend-gules.vercel.app'
+    apiUrl: 'https://backend-finals-fawn.vercel.app'
 };
